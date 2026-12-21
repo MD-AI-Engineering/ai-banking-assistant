@@ -1,0 +1,28 @@
+# Automatically normalise text files
+* text=auto
+
+# Python source files
+*.py text eol=lf
+
+# GitHub Actions and configuration
+*.yml text eol=lf
+*.yaml text eol=lf
+*.json text eol=lf
+*.toml text eol=lf
+
+# Documentation and dependencies
+*.md text eol=lf
+*.txt text eol=lf
+
+# Environment templates
+.env.example text eol=lf
+
+# Git configuration
+.gitignore text eol=lf
+.gitattributes text eol=lf
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
